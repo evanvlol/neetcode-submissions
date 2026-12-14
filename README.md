@@ -77,8 +77,13 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/evanvlol/neetcode-submissions/tree/master/0001-two-sum) |
+| [0704-binary-search](https://github.com/evanvlol/neetcode-submissions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/evanvlol/neetcode-submissions/tree/master/0001-two-sum) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/evanvlol/neetcode-submissions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
