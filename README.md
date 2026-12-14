@@ -77,6 +77,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/evanvlol/neetcode-submissions/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/evanvlol/neetcode-submissions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/evanvlol/neetcode-submissions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
@@ -85,5 +86,6 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/evanvlol/neetcode-submissions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/evanvlol/neetcode-submissions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
