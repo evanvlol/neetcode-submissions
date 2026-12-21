@@ -78,6 +78,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0001-two-sum](https://github.com/evanvlol/neetcode-submissions/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/evanvlol/neetcode-submissions/tree/master/0035-search-insert-position) |
+| [0384-shuffle-an-array](https://github.com/evanvlol/neetcode-submissions/tree/master/0384-shuffle-an-array) |
 | [0704-binary-search](https://github.com/evanvlol/neetcode-submissions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
@@ -111,8 +112,17 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/evanvlol/neetcode-submissions/tree/master/0231-power-of-two) |
+| [0384-shuffle-an-array](https://github.com/evanvlol/neetcode-submissions/tree/master/0384-shuffle-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/evanvlol/neetcode-submissions/tree/master/0231-power-of-two) |
+## Design
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/evanvlol/neetcode-submissions/tree/master/0384-shuffle-an-array) |
+## Randomized
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/evanvlol/neetcode-submissions/tree/master/0384-shuffle-an-array) |
 <!---LeetCode Topics End-->
