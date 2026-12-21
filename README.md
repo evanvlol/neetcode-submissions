@@ -91,6 +91,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
 |  |
@@ -103,5 +104,6 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
