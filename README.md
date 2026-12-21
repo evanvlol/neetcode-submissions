@@ -88,4 +88,20 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0035-search-insert-position](https://github.com/evanvlol/neetcode-submissions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/evanvlol/neetcode-submissions/tree/master/0704-binary-search) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0234-palindrome-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/evanvlol/neetcode-submissions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
